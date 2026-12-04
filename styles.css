@@ -1,0 +1,103 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #142b46;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+section {
+    background-color: white;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #142b46;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+button {
+    background-color: #285580;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #142b46;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #142b46;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Dark Mode */
+
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode section {
+    background-color: #333;
+}
+
+.dark-mode section h2 {
+    color: lightblue;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+
+/* PDF Formatting */
+
+@media print {
+    button {
+        display: none;
+    }
+
+    body, header, section, footer,
+    body.dark-mode,
+    body.dark-mode section {
+        background-color: white;
+        color: black;
+    }
+
+    section {
+        margin: 10px;
+    }
+
+    section h2,
+    body.dark-mode section h2 {
+        color: black;
+    }
+}
